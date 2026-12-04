@@ -130,3 +130,7 @@ article.vid.manual h4 { margin: 1.4rem 0 0.2rem; font-size: 1.05rem; }
 article.vid.manual .manual-steps { flex: 1 1 18rem; font-size: 0.9rem; }
 article.vid.manual .manual-steps ol { padding-left: 1.2rem; margin: 0.3rem 0 0; }
 article.vid.manual figure.sim.solo { flex: 1 1 24rem; }
+figure.still.wide { margin: 1rem 0 0; }
+figure.still.wide img { width: 100%; height: auto; border-radius: 4px; display: block; }
+figure.still.wide figcaption { font-size: 0.85rem; opacity: 0.8; margin-top: 0.3rem; }
+figure.still.wide .credit { opacity: 0.7; }
