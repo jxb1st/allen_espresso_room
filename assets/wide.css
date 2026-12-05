@@ -105,7 +105,7 @@ ul.dialogue .tag.flag { border-color: var(--accent, #4b2e83); color: var(--accen
 .vid ol.steps li .t a { color: var(--ink-3, #8b867e); text-decoration: none; font-variant-numeric: tabular-nums; border-bottom: 1px dotted var(--ink-3, #8b867e); }
 .vid ol.steps li .ours { display: block; color: var(--ink-3, #8b867e); font-size: 0.82rem; }
 .mark { font-weight: 700; text-align: center; }
-.mark.covered { color: #2f6b3a; } .mark.mechanism { color: #8a6d1f; } .mark.gap { color: var(--fail, #9a3b2e); } .mark.out { color: var(--ink-3, #8b867e); }
+.mark.covered { color: #2f6b3a; } .mark.mechanism { color: #8a6d1f; } .mark.differs { color: #5a5f8a; } .mark.gap { color: var(--fail, #9a3b2e); } .mark.out { color: var(--ink-3, #8b867e); }
 .legend { font-size: 0.9rem; color: var(--ink-2, #5f5b55); margin: 0.3rem 0 1rem; }
 .legend .mark { display: inline-block; width: 1.2rem; }
 h3.group { margin: 1.8rem 0 0.2rem; font-size: 1.15rem; color: var(--accent, #4b2e83); }
