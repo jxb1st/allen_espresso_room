@@ -134,3 +134,10 @@ figure.still.wide { margin: 1rem 0 0; }
 figure.still.wide img { width: 100%; height: auto; border-radius: 4px; display: block; }
 figure.still.wide figcaption { font-size: 0.85rem; opacity: 0.8; margin-top: 0.3rem; }
 figure.still.wide .credit { opacity: 0.7; }
+
+/* the minimal page (2026-12-06): pipeline figures and video demos only */
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.2rem 1.6rem; }
+.vgrid .vid.card { border-top: 0; padding: 0; }
+.vgrid .vid.card h3 { font-size: 1rem; margin: 0 0 0.35rem; }
+figure.fig.wide svg { width: 100%; height: auto; display: block; }
+@media (max-width: 720px) { .vid .pair { grid-template-columns: minmax(0, 1fr); row-gap: 0.8rem; } }
